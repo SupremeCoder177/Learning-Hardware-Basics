@@ -1,0 +1,40 @@
+Chater HB8
+
+The Control Unit, or the brain inside the brain. It is the main characters of the processor's story arc.
+
+Think of ALU as a worker, and registers as helpers, and by that logic the CU (control unit) is the master which delegates task to the worker, which performs the task
+with the help of the helpers.
+
+Take this analogy, the CU is a trader of iron, the ALU is a blacksmith, and Registers are the apprentice, assistants etc for the blacksmith.
+The task of the blacksmith is to make iron, and helpers will help him do it, but they need iron ore do make iron, that is where the control unit comes in. It gives iron ore (data) to the
+blacksmith (ALU) which turns it into iron bars (processed data) with the help of helpers (registers).
+
+The data moves from places to places and is decoded and encoded and this results in you having a computer which thinks (not really).
+
+The data movement is not one directional, it can move in any way and from anywhere, also the closer the storage where data is kept is to the processors, the faster the processor can fetch the data. This is not because
+of the actual distance between them but rather of how data is moved from one place to another.
+
+Data moves in this fashion
+
+	(Integrated GPU)
+		iGPU
+		 ↑
+		 ↓
+
+Storage <-----> RAM <-----> Cache <-----> Registers <------> ALU
+		 ↑
+		 ↓
+		VRAM <-----> GPU Caches <------> Framebuffer (See SCo4)
+	(if you have a seperate GPU) 
+
+
+The system for gpu accessing the RAM is a bit different for dedicated GPU's and iGPU's but still they access data from the RAM nevertheless.
+Now CU controls the data flow for most part except for rendering, rendering things like graphics for games is done by GPU, so the software like the
+game engine tells OS to load data from disk to RAM if not already loaded, and the CPU instructs the GPU to use that data for rendering using Graphics API like Vulkan, DirectX, OpenGL etc.
+
+Now here is the thing. Data is read and written to Storage by the OS and OS only, the CU doesn't do anything related to moving/reading/writing data to anywhere. It just tells the API which handles such requests to do so
+for it. See SB3 for the meaning of API.
+Now truth be told, the CU is not the only thing in the CPU which orchestrates data movement, for certain cases some other things like CPU cores do so too, but that is beyond this chapter, this is just the basics man.
+
+Ok so final note: CU orchestrated data movement for other things so that they can use the data for processing, execution or rendering or whatever. 
+

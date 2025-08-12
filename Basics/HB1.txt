@@ -1,0 +1,34 @@
+Chapter HB1 
+
+Ok let's talk about how the hell, does a computer even works, for those of you who don't know
+computers are basically made out of silicon primarily. Whether it is for transistors or chips or storage,
+most of what a computer is, just silicon.
+
+Silicon is the element no. 14. Now you may ask me, what in the hell does that got to do with why 
+we use silicon instead of say iron.
+
+Well chill there, look I don't know if you know about valency and stuff, but it just means
+in the most common sense the number of electrons an atom need to complete it's octet in the outermost shell.
+
+(If that sounded like egyption to you then check out the refreces notes and then come back here.)
+
+So since a silicon atom has 14 electrons that means it is tetravalent (tetra = 4), meaning its valency is 4, what is so special
+about having a valency of 4, well it is very special. That means to round up to 8 you can either take in 4 electrons or lose 4 electrons.
+But both of which are difficult because of how physics work, atoms which are tetravalent simply form covalent bonds.
+Now this is not so interesting in the field of computer science until it is.
+
+Because Transistors, the most basic thing which a computer needs to become, well a computer, is made of silicon (not pure silicon though)
+
+Transistors Are Made of 4 things, (i)  Silicon Dioxide: SiO2 (i think) (Non-conductive, acts as a insulator)
+				  (ii) Polysilicon : (Conductive Silicon)
+				  (iii) P-Type Silicon (Positive silicon)
+				  (iv) N-Type Silicon (Negative Silicon)
+
+Now don't let those things fool ya, they are much simpler than you think, you see I can't very well explain how a 
+transistor works internally in notepad but I think I can give you a vague idea.
+All a transistor is, is that its a switch which can be turned on and off, the only difference between them and the wall switched we
+have for things like fans and lights is that, these can be made incredibly small and can be turned on and off rapidly.
+
+But like what does a switch gotta do with say storing an image file.
+I glad you asked see you in HB2.
+

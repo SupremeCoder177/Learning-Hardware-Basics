@@ -1,0 +1,42 @@
+Chapter HB6
+
+This is all about how in the hell a processor does, processing.
+To be honest with you, I have not spent that much time on this topic (which is kind of stupid), which is ironic because if you don't understand this then well,
+let's just say "You have a long road ahead."
+
+We have to start from the very beginnig, at first computers were only used for calculation and other maths related stuff. In fact if this story is correct  which I heard from my friend, the first computer was made to decode
+the secret messages of armies during WWII, now whether this is true or not I don't know.
+
+But that is just to say, nobody expected to use computer in the way we now use them. So if I am being honest, nothing has changed, the way we use computer's processors is the same. We use them for calculations nothing more.
+But the fact that now we can use them extremely fast and in many ways like using multiple at the same time, or make processors which are good are doing a specific type of calculation (GPU and TPU) extremely fast makes things
+interesting.
+
+But internally a processor is made of half-adders and full-adders, which are in turn made of logic gates (AND, OR, XOR, NOT) and these gates in turn are made of transistors.
+So at the extreme core its just transistors and circuit lines sending in input and taking out output.
+
+A processor is usually divided in parts :-
+(i) ALU (Arithemtic processing unit)
+
+	This unit is the one which actually does the calculating, they use binary rules for addition, subtraction and whatnot. The main things inside are just logic gates combined to form
+	half and full-adder circuits which output 0 or 1, based on the input.
+	More on logic gates later.
+
+(ii) Registers (Fast Access Memory) 
+	
+	You know how when we do calculation we write down stuff, like for exmaple say I want you to calculate, 29 * 27 + (90 / 4), now first you fill calculate 29 * 27 and write it somewhere, then you will calculate 90 / 4 
+	and write that somewhere, then add them both and write the result somewhere else.
+	That's what registers are for the processors, since most of the times the equation they have to solve is not as simple as 1 + 1, so they need somewhere to store results like we do on paper.
+	And since they are built into the processor, they are extremely fast to access.
+
+(iii) Control Unit (The brain of the brain)
+	
+	This is it, this is what makes a simple calculation performing machine like ALU and Registers into a thing that can become the brain. To explain this I need a whole dedicated chapter, see HB8.
+
+(iv) Cache L1 (Memory)
+	
+	The things the processors needs to process are stored here, data is first loaded from storage into RAM, then into this cache then finally into the registers
+	So the execution go like this.
+	Storage --> RAM --> Cache --> Registers
+	More on cache's and data loading etc in HB9
+	
+

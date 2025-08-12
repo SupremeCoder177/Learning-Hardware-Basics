@@ -1,0 +1,22 @@
+Chapter HB5
+
+This chapter is all about, understanding how in the hell can 1s and 0s be used to like I don't know render a game on your screen.
+Ok it all comes down to your processor (duh).
+
+At the basic level computers can only work with 1's and 0's (at least normal computers), there are quantum computers working with qubits, which represent a state between 0 and 1. But I am not smart
+enough to explain them, look them up on your own later. Right back to the topic, computer work in 1's and 0's.
+
+Now say you told someone who is a painter to make dots on a canvas, he will start to paint a black dot if you say 0 and a white dot if you say 1. Now he will not randomly place these dots anywhere, 
+he will begin from the top left of the canvas (in most cases), and work in rows until he reaches the bottom right, the dots will be of the same size and same color dots will be completely identical.
+Now if you get creative enough, you can paint images only using black and white, sure you probably won't have any 3D illusion because there is no shading but nevertheless, it will be an image.
+
+Why do you think computer does anything different?
+
+In the context of the example I just used, the painter is the processor and the canvas is the monitor. You see when you want to display an image on screen all you have to do is first convert an image in a grid
+of pixels, store their color values in a memory stick, plug the stick into a computer, read the memory from the stick, and based on the data, paint a certain color on a certain pixel on the screen.
+Again this is extreme oversimplification but there you have it, the basic concept.
+
+You want more?
+
+Ok if you specifically want to know how images are stored in digital format, then it is pretty simple. Most images are stored in the (red, green, blue) format. You see you can't store names of colors in the data to tell
+the processor which color of pixel you want to paint, computers use this system. Almost any color in existence can be defined by specifying the intensity of red, green, and blue in it. So it can store 256 * 256 * 256 = 1.6 milion colors.

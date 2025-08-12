@@ -1,0 +1,42 @@
+Chapter HB7
+
+Ok logic gates, here we go.
+(If you have done some programming logic in any language before this should be totally ez for you)
+
+AND gate - Takes in input from two lines, and gives output of 1 is both the input line were 1
+	
+	Input1  | Input2  | Output
+	   0    |    0    |    0
+	   1    |    0    |    0
+	   0    |    1    |    0
+	   1    |    1    |    1
+
+
+OR gate - Take in input from two lines as well, gives output of 1 if any single one of the lines were 1
+	
+	Input1  | Input2  | Output
+	   0    |    0    |    0
+	   1    |    0    |    1
+	   0    |    1    |    1
+	   1    |    1    |    1
+
+
+XOR gate - Takes in input from two lines as well, behaved oppositely of the OR gate, which means it only gives output of 1 if both input were 0 or 1
+
+	Input1  | Input2  | Output
+	   0    |    0    |    1
+	   1    |    0    |    0
+	   0    |    1    |    0
+	   1    |    1    |    1
+
+
+NOT gate - Reversed the input
+
+	Input  |  Output
+	  0    |    1
+	  1    |    0
+
+
+Well that was all about logic gates see you in next chapter.
+	
+	

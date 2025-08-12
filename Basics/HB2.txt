@@ -1,0 +1,18 @@
+Chapter HB2
+
+Since now we know what a transistor is, I think we can move on to more interesting stuff, for example.
+How in the hell does a switch make a computer. Well it is not the switch itself which does it, but it also needs something
+called a capacitor, which is basically a device used to store electricity. 
+(Look I am not a physics teacher so please learn about capacitors yourself in detail) 
+
+
+Now This chapter is how in the hell basic memory storing works.
+
+A thing like a hard disk (hdd) or a solid state drive (ssd), store data in a way that when
+a transistor is turned on, or in other words when a switch is turned on, current flows into a capactitor connected to the
+other side and stores an electric current, which represents a binary 1, and an absence of current in the capacitor represent a binary 0.
+
+BOOM, you now know what makes those 1s and 0s.
+
+Ok but seriously though, the techonology needed to make such designs on a scale of nanometers is mind blowing and what I told you is just
+the basic stuff, the reality is more complex but it revolves around this concept.

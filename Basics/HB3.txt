@@ -1,0 +1,8 @@
+Chapter HB3
+
+A very basic question might have come to your head, ok I now know how data is stored internally but like how do I access that data. 
+Very well young lad a good question indeed.
+
+Remember how I said capacitors store current which represents binary values, well to read those values all you need to do is
+open the switch (transistor) and let the current flow from the capacitor, if the capacitor had any current in it, it would be read by a machine
+and will be read as a binary 1, if no current is detected then it will be read as a binary 0.

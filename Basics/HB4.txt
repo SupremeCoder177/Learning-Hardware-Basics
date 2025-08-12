@@ -1,0 +1,16 @@
+Chapter HB4
+
+Ok this chapter is all about the question you asked in HB1. Well the question was "what does a switch (transistor) have to do with say storing an image file".
+We kind of already explained how data is stored so it should be obvious by now but if it is not then here are the details.
+
+First of all memory is made of grids of transistors connected to capacitors, there is a thin line of conductive metal connecting one row
+of all transistors, this line is called the ADDRESS LINE.
+
+The address line is used to read and write data, for instance. If you want to read data then send an electric current through the line and all the transistors will be
+turned to on state, basically you can know charge the capacitors to store data, if you want to store a 1, then send a current, if a 0 then don't send anything. Again this is just really oversimplification
+and there are things like flash memory and other things which are way more complex, but this is the basic concept.
+
+To read data, send a second electric current and again open the transistors, this time don't send any more current. The capacitors with current in them will discharge and send current through the 
+address line, at the end (or start) of the line there is a current detector. If current is sent, it will be detected and it will be read as a binary 1, if nothing is detected then a binary 0 will be read.
+
+Again this is super oversimplified, and most of the things I told you might not even be used anymore in the process of making HDD or SDD, but this is what the basic concept was behind digital memory. 
